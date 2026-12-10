@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: orders-api
+  description: Order intake and listing service.
+  annotations:
+    github.com/project-slug: rehandwi03/orders-api
+    argocd/app-name: orders-api
+    backstage.io/kubernetes-namespace: apps
+    backstage.io/kubernetes-label-selector: app.kubernetes.io/name=orders-api
+spec:
+  type: service
+  lifecycle: experimental
+  owner: rehandwi03
+  system: commerce
